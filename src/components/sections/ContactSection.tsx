@@ -19,6 +19,7 @@ import { toast } from "sonner";
 import { SectionHeading } from "./SectionHeading";
 import { contact } from "@/data/portfolio";
 import { supabase } from "@/integrations/supabase/client";
+import { FunctionsHttpError } from "@supabase/supabase-js";
 
 const iconMap = {
   mail: Mail,
@@ -32,6 +33,7 @@ const iconMap = {
 const messageSchema = z.object({
   name: z.string().trim().min(1, "Please enter your name").max(100),
   email: z.string().trim().email("Please enter a valid email address").max(255),
+  subject: z.string().trim().max(150, "Subject must be under 150 characters").optional(),
   message: z
     .string()
     .trim()
@@ -44,11 +46,13 @@ export const ContactSection = () => {
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (sending) return;
     const form = e.currentTarget;
     const data = new FormData(form);
     const parsed = messageSchema.safeParse({
       name: data.get("name"),
       email: data.get("email"),
+      subject: data.get("subject") ?? "",
       message: data.get("message"),
     });
 
@@ -58,20 +62,24 @@ export const ContactSection = () => {
     }
 
     setSending(true);
-    const { error } = await supabase.from("contact_messages").insert({
-      name: parsed.data.name,
-      email: parsed.data.email,
-      message: parsed.data.message,
-    });
-    setSending(false);
-
-    if (error) {
-      toast.error("Could not send your message. Please try again or email me directly.");
-      return;
+    try {
+      const { data: res, error } = await supabase.functions.invoke("send-contact-email", {
+        body: parsed.data,
+      });
+      if (error || !res?.success) {
+        if (error instanceof FunctionsHttpError) {
+          console.error("send-contact-email failed:", await error.context.text());
+        }
+        toast.error("Could not send your message. Please try again or email me directly.");
+        return;
+      }
+      toast.success("Message sent — I'll get back to you within 24 hours.");
+      form.reset();
+    } catch {
+      toast.error("Network error. Please try again.");
+    } finally {
+      setSending(false);
     }
-
-    toast.success("Message sent — I'll get back to you within 24 hours.");
-    form.reset();
   };
 
 
@@ -173,6 +181,15 @@ export const ContactSection = () => {
                 required
                 placeholder="your@email.com"
               />
+            </div>
+            <div>
+              <label
+                htmlFor="subject"
+                className="mb-2 block font-mono text-[11px] text-muted-foreground"
+              >
+                // subject (optional)
+              </label>
+              <Input id="subject" name="subject" maxLength={150} placeholder="What's it about?" />
             </div>
             <div>
               <label
