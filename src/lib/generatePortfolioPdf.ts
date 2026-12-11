@@ -1,7 +1,6 @@
 import { jsPDF } from "jspdf";
 import {
   about,
-  certificates,
   contact,
   education,
   experience,
@@ -215,7 +214,6 @@ export async function generatePortfolioPdf() {
     "Featured Projects",
     "Work Experience",
     "Education & Languages",
-    "Certifications",
     "Contact",
   ].forEach((item, i) => {
     text(`${String(i + 1).padStart(2, "0")}   ${item}`, { size: 11, gap: 1.5 });
@@ -355,17 +353,8 @@ export async function generatePortfolioPdf() {
   text("LANGUAGES", { size: 8.5, style: "bold", color: MUTED, gap: 3 });
   languages.forEach((l) => text(`${l.name} — ${l.level}`, { size: 10, gap: 1 }));
 
-  /* ---------- Certifications ---------- */
-  sectionHeader("06", "Certifications", "Certifications");
-  certificates.forEach((c) => {
-    ensure(26);
-    text(c.title, { style: "bold", size: 12, gap: 1 });
-    text(`${c.issuer}  ·  ${c.year}`, { size: 9.5, color: BRAND, gap: 2 });
-    text(c.description, { size: 9.5, color: MUTED, gap: 6 });
-  });
-
   /* ---------- Contact ---------- */
-  sectionHeader("07", "Contact", contact.headline, contact.intro);
+  sectionHeader("06", "Contact", contact.headline, contact.intro);
   text(contact.blurb, { size: 10.5, color: MUTED, gap: 8 });
   contact.channels.forEach((c) => {
     if (c.href && c.href.startsWith("http")) {

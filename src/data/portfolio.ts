@@ -1,11 +1,5 @@
 import storeDashboardShot from "@/assets/Store_Managment_System_Dashboard.png";
-import awsMlCert from "@/assets/SimpleLearn_AWS_ML.jpg";
-import deeplearningCert from "@/assets/DeepLearning.AI.jpg";
 import internshipCert from "@/assets/TTT_Internship.jpg";
-import mernCert from "@/assets/TTT_MERN-Stack.jpg";
-import simplilearnAiCert from "@/assets/Simple_Learn_AI.jpg";
-import unSdgCert from "@/assets/UNITAR.jpg";
-import wfpRupaniCert from "@/assets/WFP.jpg";
 import artGallery from "@/assets/ArtGallery_php.jpg";
 
 
@@ -200,96 +194,6 @@ export const languages = [
   { name: "English", level: "Intermediate" },
 ];
 
-export type CertificateGroup = "Professional & Training" | "Online Courses";
-
-export const certificates: Array<{
-  id: number;
-  title: string;
-  issuer: string;
-  year: string;
-  group: CertificateGroup;
-  credentialId?: string;
-  description: string;
-  image: string;
-  url?: string;
-}> = [
-  {
-    id: 1,
-    title: "Develop and Implement STI for SDGs Roadmaps — Level I",
-    issuer: "UN DESA & UNITAR",
-    year: "Jul 2026",
-    group: "Online Courses",
-    description:
-      "United Nations course on developing and implementing Science, Technology and Innovation roadmaps for the Sustainable Development Goals.",
-    image: unSdgCert,
-  },
-  {
-    id: 2,
-    title: "Vocational Training: Mobile App Development",
-    issuer: "WFP in cooperation with Rupani Foundation",
-    year: "Nov 2025 — Apr 2026",
-    group: "Professional & Training",
-    description:
-      "Six-month vocational training program in mobile application development, covering cross-platform app building and practical project work.",
-    image: wfpRupaniCert,
-  },
-  {
-    id: 3,
-    title: "Software Engineering Internship",
-    issuer: "Top In Town Technology",
-    year: "Jul 5 — Oct 5, 2025",
-    group: "Professional & Training",
-    credentialId: "TTT-003463",
-    description:
-      "Three-month professional internship building production front-end features with React.js, TypeScript and Tailwind CSS in an Agile team.",
-    image: internshipCert,
-  },
-  {
-    id: 4,
-    title: "AI For Everyone",
-    issuer: "DeepLearning.AI — Coursera",
-    year: "Sep 2025",
-    group: "Online Courses",
-    description:
-      "Non-technical foundations of artificial intelligence: what AI can and cannot do, AI project workflows and building AI-enabled products.",
-    image: deeplearningCert,
-    url: "https://coursera.org/verify",
-  },
-  {
-    id: 5,
-    title: "AWS Foundations: Machine Learning Basics",
-    issuer: "AWS × Simplilearn SkillUp",
-    year: "Sep 2025",
-    group: "Online Courses",
-    credentialId: "8930008",
-    description:
-      "Foundational machine learning concepts on AWS, including core ML services, model lifecycle and practical use cases.",
-    image: awsMlCert,
-  },
-  {
-    id: 6,
-    title: "Introduction to Artificial Intelligence",
-    issuer: "Simplilearn SkillUp",
-    year: "Sep 2025",
-    group: "Online Courses",
-    credentialId: "8920098",
-    description:
-      "Introduction to AI concepts, machine learning fundamentals, neural networks and real-world applications of intelligent systems.",
-    image: simplilearnAiCert,
-  },
-  {
-    id: 7,
-    title: "MERN Stack Development",
-    issuer: "Top In Town Technology",
-    year: "Jan 4 — Jul 2, 2025",
-    group: "Professional & Training",
-    credentialId: "TTT-003462",
-    description:
-      "Six-month intensive MERN stack program: MongoDB, Express.js, React.js and Node.js, REST API design, authentication and deployment.",
-    image: mernCert,
-  },
-];
-
 export const vercelUrl = "https://vercel.com/sohrabmalikzada2003-8136s-projects";
 export const githubUrl = "https://github.com/Sohrab-Malikzada";
 export const linkedinUrl = "https://linkedin.com/in/sohrab-malikzada";
@@ -349,6 +253,5 @@ export const navSections = [
   { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
   { id: "experience", label: "Experience" },
-  { id: "certificates", label: "Certificates" },
   { id: "contact", label: "Contact" },
 ];

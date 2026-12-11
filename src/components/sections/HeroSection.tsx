@@ -178,7 +178,6 @@ export const HeroSection = () => {
                 height={900}
                 className="h-full w-full object-cover"
               />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-background/50 to-transparent" />
               {/* corner brackets */}
               <span className="pointer-events-none absolute left-4 top-4 h-8 w-8 rounded-tl-lg border-l-2 border-t-2 border-primary" />
               <span className="pointer-events-none absolute right-4 top-4 h-8 w-8 rounded-tr-lg border-r-2 border-t-2 border-primary" />
