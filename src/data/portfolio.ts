@@ -13,7 +13,6 @@ export const profile = {
   stats: [
     { value: "3", label: "Experience Roles" },
     { value: "3", label: "Featured Projects" },
-    { value: "2025", label: "University Start" },
   ],
 };
 
