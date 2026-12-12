@@ -4,12 +4,10 @@ import {
   contact,
   education,
   experience,
-  languages,
   profile,
   projects,
   coreSkills,
   additionalSkills,
-  learningSkills,
 } from "@/data/portfolio";
 import profileImage from "@/assets/sohrab-profile.jpg";
 
@@ -213,7 +211,7 @@ export async function generatePortfolioPdf() {
     "Technical Skills",
     "Featured Projects",
     "Work Experience",
-    "Education & Languages",
+    "Education",
     "Contact",
   ].forEach((item, i) => {
     text(`${String(i + 1).padStart(2, "0")}   ${item}`, { size: 11, gap: 1.5 });
@@ -247,7 +245,7 @@ export async function generatePortfolioPdf() {
     "02",
     "Skills",
     "Technical Skills",
-    "Core MERN stack expertise, supported by a broader set of technologies.",
+    "Frontend, backend, database, and development tools from my resume.",
   );
   const skillBlock = (heading: string, value: string) => {
     ensure(14);
@@ -264,17 +262,16 @@ export async function generatePortfolioPdf() {
   );
   y += 2;
   skillBlock(
-    "Additional Technologies",
+    "Development Tools",
     additionalSkills.map((t) => t.name).join("   ·   "),
   );
-  skillBlock("Currently Learning", learningSkills.map((t) => t.name).join("   ·   "));
 
   /* ---------- Projects ---------- */
   sectionHeader(
     "03",
     "Projects",
     "Featured Projects",
-    "Selected work spanning web platforms, real-time tools, and mobile apps.",
+    "Selected web projects and collaborative frontend development.",
   );
   projects.forEach((p, idx) => {
     ensure(120);
@@ -308,6 +305,7 @@ export async function generatePortfolioPdf() {
       color: MUTED,
       gap: 4,
     });
+    if ("outcome" in p) text(p.outcome, { size: 9.5, color: MUTED, gap: 4 });
     link("GitHub", p.github);
     link("Live Demo", p.demo);
     y += 6;
@@ -330,10 +328,7 @@ export async function generatePortfolioPdf() {
     text(job.role, { style: "bold", size: 14, gap: 1 });
     text(`${job.company}  ·  ${job.type}`, { size: 10, color: BRAND, gap: 1 });
     text(`${job.period}  ·  ${job.location}`, { size: 9, color: MUTED, gap: 4 });
-    job.points.forEach((point) => text(`•  ${point}`, { size: 9.5, color: MUTED, gap: 1 }));
-    y += 2;
-    text(`Impact: ${job.impact}`, { size: 9.5, style: "italic", color: INK, gap: 3 });
-    text(`Tech: ${job.tech.join("  ·  ")}`, { size: 9, color: MUTED, gap: 7 });
+    y += 7;
   });
 
   /* ---------- Education ---------- */
@@ -344,14 +339,6 @@ export async function generatePortfolioPdf() {
     color: MUTED,
     gap: 4,
   });
-  text(education.description, { size: 10, color: MUTED, gap: 7 });
-  text("RELEVANT COURSEWORK", { size: 8.5, style: "bold", color: MUTED, gap: 3 });
-  education.coursework.forEach((c, i) =>
-    text(`${String(i + 1).padStart(2, "0")}   ${c}`, { size: 10, gap: 1 }),
-  );
-  y += 6;
-  text("LANGUAGES", { size: 8.5, style: "bold", color: MUTED, gap: 3 });
-  languages.forEach((l) => text(`${l.name} — ${l.level}`, { size: 10, gap: 1 }));
 
   /* ---------- Contact ---------- */
   sectionHeader("06", "Contact", contact.headline, contact.intro);

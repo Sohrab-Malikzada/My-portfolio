@@ -1,43 +1,9 @@
-import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, Github, Linkedin, Mail, Terminal, Triangle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { DownloadPortfolioButton } from "@/components/DownloadPortfolioButton";
 import { profile, contact, githubUrl, linkedinUrl, vercelUrl } from "@/data/portfolio";
 import profileImage from "@/assets/sohrab-profile.jpg";
-
-const useTypewriter = (words: string[]) => {
-  const [text, setText] = useState("");
-  const [wordIndex, setWordIndex] = useState(0);
-  const [deleting, setDeleting] = useState(false);
-
-  useEffect(() => {
-    const current = words[wordIndex % words.length];
-    const done = !deleting && text === current;
-    const cleared = deleting && text === "";
-
-    const timeout = setTimeout(
-      () => {
-        if (done) return setDeleting(true);
-        if (cleared) {
-          setDeleting(false);
-          setWordIndex((i) => i + 1);
-          return;
-        }
-        setText(
-          deleting
-            ? current.slice(0, text.length - 1)
-            : current.slice(0, text.length + 1),
-        );
-      },
-      done ? 1600 : deleting ? 40 : 90,
-    );
-
-    return () => clearTimeout(timeout);
-  }, [text, deleting, wordIndex, words]);
-
-  return text;
-};
 
 const socialLinks = [
   { icon: Github, href: githubUrl, label: "GitHub" },
@@ -47,7 +13,6 @@ const socialLinks = [
 ];
 
 export const HeroSection = () => {
-  const typed = useTypewriter(profile.roles);
 
   return (
     <section
@@ -104,11 +69,10 @@ export const HeroSection = () => {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.35 }}
-              className="mt-6 flex items-center gap-3 font-mono text-lg text-muted-foreground md:text-xl"
+              className="mt-6 flex items-center gap-3 text-2xl font-extrabold tracking-tight md:text-3xl"
             >
               <Terminal className="h-5 w-5 text-primary" />
-              <span>{typed}</span>
-              <span className="inline-block h-6 w-[2px] animate-pulse bg-primary" />
+              <span className="text-gradient">{profile.title}</span>
             </motion.div>
 
             <motion.p
@@ -173,7 +137,7 @@ export const HeroSection = () => {
             <div className="relative overflow-hidden rounded-3xl border border-border bg-card glow-ring">
               <img
                 src={profileImage}
-                alt="Portrait of Sohrab Malikzada, aspiring full-stack developer"
+                alt="Portrait of Sohrab Malikzada, full-stack web developer"
                 width={900}
                 height={900}
                 className="h-full w-full object-cover"

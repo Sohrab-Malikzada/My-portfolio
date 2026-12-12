@@ -1,5 +1,5 @@
 import storeDashboardShot from "@/assets/Store_Managment_System_Dashboard.png";
-import internshipCert from "@/assets/TTT_Internship.jpg";
+import kabulRentalShot from "@/assets/kabul-car-rental.jpg.asset.json";
 import artGallery from "@/assets/ArtGallery_php.jpg";
 
 
@@ -7,47 +7,26 @@ export const profile = {
   name: "Sohrab Malikzada",
   firstName: "Sohrab",
   lastName: "Malikzada",
-  title: "Full-Stack Developer",
-  roles: [
-    "Full-Stack Developer",
-    "MERN Stack Developer",
-  ],
+  title: "Full-Stack Web Developer",
   availability: "Available for opportunities",
-  intro:
-    "Software Engineering student specialised in the MERN stack Development — React.js, Node.js, Express.js and MongoDB. I build responsive interfaces, clean REST APIs and database-driven dashboards, with hands-on industry experience from a three-month software engineering internship.",
+  intro: "Full-Stack Web Developer with hands-on, real-world experience in web development and collaborative software projects.",
   stats: [
-    { value: "3", label: "Months Internship" },
-    { value: "7", label: "Certifications" },
-    { value: "3", label: "Languages Spoken" },
+    { value: "3", label: "Experience Roles" },
+    { value: "3", label: "Featured Projects" },
+    { value: "2025", label: "University Start" },
   ],
 };
 
 export const about = {
   paragraphs: [
-    "I'm a Software Engineering student at Rana University in Kabul, Afghanistan, focused on full-stack web development with the MERN stack. I gained hands-on industry experience through a three-month software engineering internship at Top In Town Technology, and I keep learning by building real projects.",
-    "My day-to-day toolkit is React.js, TypeScript, JavaScript and Tailwind CSS on the front end, with Node.js, Express.js, Mongoose and MongoDB on the back end. I enjoy responsive interfaces, clean REST APIs and database integration — and I'm currently expanding my knowledge of Next.js and React Native.",
+    profile.intro,
+    "Focused on building fast, modern, and clean web applications using React.js, Next.js, Node.js, Express.js, and MongoDB. Experienced in developing application features and using Git and GitHub for version control and team collaboration.",
   ],
   highlights: [
-    {
-      title: "Responsive Web Design",
-      description:
-        "Interfaces that work well on every screen size, with usability and user experience as the starting point.",
-    },
-    {
-      title: "API & Database Integration",
-      description:
-        "REST APIs with Node.js and Express, connected to MongoDB through Mongoose for real, persistent data.",
-    },
-    {
-      title: "Problem Solving",
-      description:
-        "Debugging complex UI and logic issues patiently until the root cause — not just the symptom — is fixed.",
-    },
-    {
-      title: "Version Control & Teamwork",
-      description:
-        "Git and GitHub workflows, code reviews and agile collaboration practiced during my internship.",
-    },
+    { title: "Modern Web Applications", description: "Building fast, modern, and clean web applications." },
+    { title: "Full-Stack Development", description: "React.js, Next.js, Node.js, Express.js, and MongoDB." },
+    { title: "Application Features", description: "Hands-on, real-world experience developing web application features." },
+    { title: "Team Collaboration", description: "Git and GitHub for version control and collaborative software projects." },
   ],
 };
 
@@ -65,52 +44,47 @@ export const coreStack: Tech[] = [
 ];
 
 export const coreSkills: Array<{ group: string; items: Tech[] }> = [
-  {
-    group: "Frontend",
-    items: [
-      { name: "HTML5", icon: "Html5" },
-      { name: "CSS3", icon: "Css" },
-      { name: "Tailwind CSS", icon: "Tailwindcss" },
-      { name: "JavaScript", icon: "Javascript" },
-      { name: "React.js", icon: "React" },
-      { name: "TypeScript", icon: "Typescript" },
-    ],
-  },
-  {
-    group: "Backend",
-    items: [
-      { name: "Node.js", icon: "Nodedotjs" },
-      { name: "Express.js", icon: "Express" },
-      { name: "MongoDB", icon: "Mongodb" },
-      { name: "Mongoose", icon: "Mongoose" },
-      { name: "REST APIs", icon: null },
-    ],
-  },
+  { group: "Frontend", items: [
+    { name: "HTML", icon: "Html5" },
+    { name: "CSS", icon: "Css" },
+    { name: "JavaScript", icon: "Javascript" },
+    { name: "TypeScript", icon: "Typescript" },
+    { name: "React.js", icon: "React" },
+    { name: "Next.js", icon: "Nextdotjs" },
+    { name: "Tailwind CSS", icon: "Tailwindcss" },
+  ] },
+  { group: "Backend", items: [
+    { name: "Node.js", icon: "Nodedotjs" },
+    { name: "Express.js", icon: "Express" },
+    { name: "REST APIs", icon: null },
+  ] },
+  { group: "Database", items: [{ name: "MongoDB", icon: "Mongodb" }] },
 ];
 
 export const additionalSkills: Tech[] = [
-  { name: "Bootstrap", icon: "Bootstrap" },
-  { name: "jQuery", icon: "Jquery" },
-  { name: "Python", icon: "Python" },
-  { name: "PHP", icon: "Php" },
-  { name: "MySQL", icon: "Mysql" },
-  { name: "Laravel", icon: "Laravel" },
-  { name: "Oracle SQL", icon: null },
-  { name: "Firebase", icon: "Firebase" },
-  { name: "Supabase", icon: "Supabase" },
-  { name: "Flutter", icon: "Flutter" },
-  { name: "Git & GitHub", icon: "Github" },
-  { name: "WordPress", icon: "Wordpress" },
-  { name: "Figma", icon: "Figma" },
+  { name: "Git", icon: "Git" },
+  { name: "GitHub", icon: "Github" },
+  { name: "VS Code", icon: null },
 ];
 
-export const learningSkills: Tech[] = [
-  { name: "Next.js", icon: "Nextdotjs" },
-  { name: "React Native", icon: "React" },
-];
-
-// NOTE: each project has its OWN GitHub + live demo URL.
+// Project repositories are included only when supplied.
 export const projects = [
+  {
+    id: 3,
+    title: "Kabul Car Rental Website",
+    summary: "Team-based car rental platform · Frontend contribution",
+    description: "Kabul Rental Car is a team-based web development project focused on providing an online platform for car rental services. I contributed to the frontend development using React.js, working on assigned tasks and developing reusable UI components.",
+    image: kabulRentalShot.url,
+    tech: ["React.js", "JavaScript", "Tailwind CSS", "Git", "GitHub"],
+    features: [
+      "Car Card Component: Displaying car information in a structured and reusable format.",
+      "Service Card Component: Presenting available rental services through reusable UI components.",
+    ],
+    outcome: "This experience helped me strengthen my skills in React.js, component-based development, and collaborative software development.",
+    github: "",
+    demo: "https://kabulrentalcar.com/",
+    featured: true,
+  },
   {
     id: 1,
     title: "Store Management Dashboard",
@@ -147,25 +121,9 @@ export const projects = [
 ];
 
 export const experience = [
-  {
-    id: 1,
-    role: "Software Engineering Intern",
-    company: "Top In Town Technology",
-    type: "Internship",
-    period: "Jul 5, 2025 — Oct 5, 2025",
-    location: "Kabul, Afghanistan",
-    points: [
-      "Developed and optimized front-end interfaces using React.js, TypeScript, JavaScript (ES6) and Tailwind CSS",
-      "Built responsive and interactive user interfaces with a focus on usability and user experience",
-      "Participated in code reviews and Agile development processes",
-      "Used Git and GitHub for version control and team collaboration",
-    ],
-    impact:
-      "Contributed to the delivery of client web projects and improved the performance of shared UI components",
-    tech: ["React.js", "TypeScript", "JavaScript (ES6)", "Tailwind CSS", "Git", "GitHub"],
-    certificateImage: internshipCert,
-    certificateId: "TTT-003463",
-  },
+  { id: 3, role: "Frontend Developer (Volunteer)", company: "NavKids Africa Organization", type: "Volunteer", period: "November 2026 — Present", location: "Kenya | Remote" },
+  { id: 2, role: "Web Developer Intern", company: "BTB Company", type: "Internship", period: "September 2026 — Present", location: "Kabul, Afghanistan | Remote" },
+  { id: 1, role: "Software Engineering Intern", company: "Top In Town Technology", type: "Internship", period: "July 2025 — October 2025", location: "Kabul, Afghanistan | On-site" },
 ];
 
 export const education = {
@@ -174,27 +132,10 @@ export const education = {
   status: "Current",
   period: "May 2025 — Present",
   location: "Kabul, Afghanistan",
-  description:
-    "Studying Computer Science with a field focus on Software Engineering, while applying what I learn to real web development projects and my internship work.",
-  coursework: [
-    "Data Structures & Algorithms",
-    "Database Management Systems",
-    "Software Engineering Principles",
-    "Object-Oriented Programming",
-    "Web Development Technologies",
-    "Computer Networks",
-    "Operating Systems",
-    "Software Architecture",
-  ],
 };
 
-export const languages = [
-  { name: "Dari", level: "Native" },
-  { name: "Pashto", level: "Beginner" },
-  { name: "English", level: "Intermediate" },
-];
-
 export const vercelUrl = "https://vercel.com/sohrabmalikzada2003-8136s-projects";
+export const websiteUrl = "https://sohrabmalikzada.vercel.app";
 export const githubUrl = "https://github.com/Sohrab-Malikzada";
 export const linkedinUrl = "https://linkedin.com/in/sohrab-malikzada";
 
@@ -203,7 +144,7 @@ export const contact = {
   intro:
     "Open to internships, junior roles, and collaboration on interesting projects.",
   blurb:
-    "Whether you have a project in mind, want to collaborate, or are looking for a motivated MERN stack developer — I'd love to hear from you. I respond within 24 hours.",
+    "Whether you have a project in mind, want to collaborate, or are looking for a Full-Stack Web Developer — I'd love to hear from you.",
   email: "sohrabmalikzada2003@gmail.com",
   phone: "+93 783 473 212",
   location: "Kabul, Afghanistan",
@@ -233,8 +174,14 @@ export const contact = {
       icon: "linkedin" as const,
     },
     {
-      label: "Vercel",
+      label: "Website",
       value: "sohrabmalikzada.vercel.app",
+      href: websiteUrl,
+      icon: "vercel" as const,
+    },
+    {
+      label: "Vercel",
+      value: "Vercel projects",
       href: vercelUrl,
       icon: "vercel" as const,
     },

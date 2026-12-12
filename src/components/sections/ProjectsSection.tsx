@@ -12,7 +12,7 @@ export const ProjectsSection = () => {
           label="Projects"
           title="Featured"
           highlight="Projects"
-          subtitle="Selected work spanning web platforms, real-time tools, and mobile apps."
+          subtitle="Selected web projects, from collaborative frontend development to management platforms."
         />
 
         <div className="grid gap-7 md:grid-cols-2">
@@ -51,6 +51,15 @@ export const ProjectsSection = () => {
                   {project.description}
                 </p>
 
+                {"outcome" in project && (
+                  <>
+                    <ul className="mb-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted-foreground">
+                      {project.features.map((feature) => <li key={feature}>{feature}</li>)}
+                    </ul>
+                    <p className="mb-5 border-l-2 border-primary pl-3 text-sm leading-relaxed text-muted-foreground">{project.outcome}</p>
+                  </>
+                )}
+
                 <div className="mb-5 flex flex-wrap gap-2">
                   {project.tech.map((t) => (
                     <span
@@ -63,14 +72,14 @@ export const ProjectsSection = () => {
                 </div>
 
                 <div className="mt-auto flex items-center gap-3 border-t border-border pt-4">
-                  <a
+                  {project.github && <a
                     href={project.github}
                     target="_blank"
                     rel="noreferrer noopener"
                     className="inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-primary"
                   >
                     <Github className="h-4 w-4" /> Code
-                  </a>
+                  </a>}
                   <a
                     href={project.demo}
                     target="_blank"

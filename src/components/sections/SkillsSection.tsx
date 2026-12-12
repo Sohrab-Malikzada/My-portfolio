@@ -1,11 +1,9 @@
 import { motion } from "framer-motion";
-import { Sparkles } from "lucide-react";
 import { SectionHeading } from "./SectionHeading";
 import { TechIcon } from "@/components/TechIcon";
 import {
   additionalSkills,
   coreSkills,
-  learningSkills,
   type Tech,
 } from "@/data/portfolio";
 
@@ -62,7 +60,7 @@ export const SkillsSection = () => {
           label="Skills"
           title="Technical"
           highlight="Skills"
-          subtitle="My core expertise is the MERN stack, supported by a broader set of technologies I use in real projects."
+          subtitle="Frontend, backend, database, and development tools from my professional resume."
         />
 
         {/* Core skills */}
@@ -102,7 +100,7 @@ export const SkillsSection = () => {
         {/* Additional */}
         <div className="mb-16">
           <h3 className="mb-6 label-eyebrow">
-            // Additional Technologies
+            // Development Tools
           </h3>
           <div className="flex flex-wrap gap-3">
             {additionalSkills.map((tech, i) => (
@@ -111,34 +109,6 @@ export const SkillsSection = () => {
           </div>
         </div>
 
-        {/* Learning */}
-        <div>
-          <h3 className="mb-6 label-eyebrow">
-            // Currently Learning
-          </h3>
-          <div className="flex flex-wrap gap-3">
-            {learningSkills.map((tech, i) => (
-              <motion.span
-                key={tech.name}
-                initial={{ opacity: 0, y: 12 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.35, delay: i * 0.06 }}
-                className="group inline-flex items-center gap-2 rounded-full border border-accent/40 bg-accent/10 px-4 py-2 text-sm font-semibold text-foreground"
-              >
-                <Sparkles className="h-3.5 w-3.5 text-accent" />
-                <TechIcon
-                  slug={tech.icon}
-                  name={tech.name}
-                  colored
-                  className="icon-3d h-[16px] w-[16px]"
-                />
-
-                {tech.name}
-              </motion.span>
-            ))}
-          </div>
-        </div>
       </div>
     </section>
   );
