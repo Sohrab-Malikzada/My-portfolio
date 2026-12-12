@@ -14,7 +14,6 @@ export const AboutSection = () => {
           label="About"
           title="About"
           highlight="Me"
-          subtitle="Hands-on web development and collaborative software projects."
         />
 
         <div className="grid gap-12 lg:grid-cols-[1fr_1fr]">
