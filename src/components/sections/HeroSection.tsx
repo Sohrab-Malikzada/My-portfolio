@@ -3,7 +3,7 @@ import { ArrowRight, Github, Linkedin, Mail, Triangle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { DownloadPortfolioButton } from "@/components/DownloadPortfolioButton";
 import { profile, contact, githubUrl, linkedinUrl, vercelUrl } from "@/data/portfolio";
-import profileImage from "@/assets/sohrab-profile.jpg";
+import profileImage from "@/assets/sohrab-profile.jpg?w=600&format=webp&quality=82";
 
 const socialLinks = [
   { icon: Github, href: githubUrl, label: "GitHub" },
@@ -22,16 +22,12 @@ export const HeroSection = () => {
       {/* Background */}
       <div className="pointer-events-none absolute inset-0 bg-grid opacity-[0.35]" />
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-background/60 to-background" />
-      <motion.div
+      <div
         aria-hidden
-        animate={{ scale: [1, 1.15, 1], opacity: [0.35, 0.55, 0.35] }}
-        transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
         className="pointer-events-none absolute -left-32 top-10 h-[28rem] w-[28rem] rounded-full bg-primary/20 blur-[120px]"
       />
-      <motion.div
+      <div
         aria-hidden
-        animate={{ scale: [1.1, 1, 1.1], opacity: [0.3, 0.5, 0.3] }}
-        transition={{ duration: 14, repeat: Infinity, ease: "easeInOut" }}
         className="pointer-events-none absolute -right-24 bottom-0 h-[26rem] w-[26rem] rounded-full bg-accent/20 blur-[120px]"
       />
 
@@ -40,7 +36,7 @@ export const HeroSection = () => {
           {/* Text */}
           <div>
             <motion.div
-              initial={{ opacity: 0, y: 16 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
               className="mb-8 inline-flex items-center gap-2 rounded-full border border-success/30 bg-success/10 px-4 py-1.5"
@@ -55,7 +51,7 @@ export const HeroSection = () => {
             </motion.div>
 
             <motion.h1
-              initial={{ opacity: 0, y: 26 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.1 }}
               className="text-5xl font-black leading-[0.95] tracking-tighter sm:text-6xl lg:text-7xl"
@@ -66,7 +62,7 @@ export const HeroSection = () => {
             </motion.h1>
 
             <motion.div
-              initial={{ opacity: 0 }}
+              initial={false}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.35 }}
               className="mt-6 flex items-center gap-3 text-2xl font-extrabold tracking-tight md:text-3xl"
@@ -75,7 +71,7 @@ export const HeroSection = () => {
             </motion.div>
 
             <motion.p
-              initial={{ opacity: 0, y: 20 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.45 }}
               className="mt-7 max-w-xl leading-relaxed text-muted-foreground"
@@ -84,7 +80,7 @@ export const HeroSection = () => {
             </motion.p>
 
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.55 }}
               className="mt-10 flex flex-wrap items-center gap-3"
@@ -103,7 +99,7 @@ export const HeroSection = () => {
             </motion.div>
 
             <motion.div
-              initial={{ opacity: 0 }}
+              initial={false}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.7 }}
               className="mt-12 flex items-center gap-4"
@@ -128,7 +124,7 @@ export const HeroSection = () => {
 
           {/* Portrait */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.94 }}
+            initial={false}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.25 }}
             className="relative mx-auto w-full max-w-sm lg:max-w-md"
@@ -137,8 +133,10 @@ export const HeroSection = () => {
               <img
                 src={profileImage}
                 alt="Portrait of Sohrab Malikzada, full-stack web developer"
-                width={900}
-                height={900}
+                width={600}
+                height={600}
+                {...{ fetchpriority: "high" }}
+                decoding="async"
                 className="h-full w-full object-cover"
               />
               {/* corner brackets */}

@@ -1,6 +1,6 @@
-import storeDashboardShot from "@/assets/Store_Managment_System_Dashboard.png";
+import storeDashboardShot from "@/assets/Store_Managment_System_Dashboard.png?w=960&format=webp&quality=78";
 import kabulRentalShot from "@/assets/kabul-car-rental.jpg.asset.json";
-import artGallery from "@/assets/ArtGallery_php.jpg";
+import artGallery from "@/assets/ArtGallery_php.jpg?w=960&format=webp&quality=78";
 
 
 export const profile = {

@@ -1,5 +1,6 @@
 # Current tasks
-- Completed: personal information matches the uploaded resume; unsupported old details and Currently Learning removed.
-- Completed: Kabul Car Rental added first with the supplied screenshot, contribution details and live link.
-- Completed: website and PDF checked in the browser; downloaded PDF visually reviewed; existing tests passed.
-- No open tasks. Kabul project code link is omitted because no repository URL was supplied.
+- Completed: initial JavaScript reduced from 6,456 kB to 780 kB; PDF generation loads only on demand and only used icons are imported.
+- Completed: WebP website images and nonblocking fonts; oversized favicon fallback removed while Vite SVG remains.
+- Completed: immediate hero content, static decorative backgrounds, reduced card blur and reduced-motion support.
+- Completed: clean typecheck, existing tests, browser checks for desktop/mobile navigation, theme and PDF download. Production tested at simulated 100 KB/s; no real-visitor vitals are available yet.
+- No open tasks.

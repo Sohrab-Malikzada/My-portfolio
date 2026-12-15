@@ -19,7 +19,8 @@ export const Navigation = () => {
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 40);
-    window.addEventListener("scroll", handleScroll);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
@@ -48,7 +49,7 @@ export const Navigation = () => {
   return (
     <>
       <motion.header
-        initial={{ y: -80 }}
+        initial={false}
         animate={{ y: 0 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
         className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${

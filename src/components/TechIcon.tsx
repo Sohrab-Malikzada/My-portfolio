@@ -1,9 +1,15 @@
-import * as icons from "simple-icons";
+import {
+  siReact, siNodedotjs, siExpress, siMongodb, siHtml5, siCss,
+  siJavascript, siTypescript, siNextdotjs, siTailwindcss, siGit, siGithub,
+} from "simple-icons";
 import { Database } from "lucide-react";
 
 type SimpleIcon = { title: string; path: string; hex: string };
 
-const registry = icons as unknown as Record<string, SimpleIcon>;
+const registry: Record<string, SimpleIcon> = {
+  siReact, siNodedotjs, siExpress, siMongodb, siHtml5, siCss,
+  siJavascript, siTypescript, siNextdotjs, siTailwindcss, siGit, siGithub,
+};
 
 export const getTechIcon = (slug: string | null): SimpleIcon | null => {
   if (!slug) return null;

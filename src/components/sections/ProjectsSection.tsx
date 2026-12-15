@@ -30,6 +30,9 @@ export const ProjectsSection = () => {
                   src={project.image}
                   alt={`${project.title} preview`}
                   loading="lazy"
+                  decoding="async"
+                  width={960}
+                  height={540}
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-card via-card/30 to-transparent" />

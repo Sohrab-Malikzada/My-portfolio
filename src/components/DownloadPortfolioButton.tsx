@@ -2,7 +2,6 @@ import { useState } from "react";
 import { Download, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { toast } from "sonner";
-import { generatePortfolioPdf } from "@/lib/generatePortfolioPdf";
 
 interface DownloadPortfolioButtonProps {
   className?: string;
@@ -21,6 +20,7 @@ export const DownloadPortfolioButton = ({
   const handleClick = async () => {
     setIsLoading(true);
     try {
+      const { generatePortfolioPdf } = await import("@/lib/generatePortfolioPdf");
       await generatePortfolioPdf();
       toast.success("Portfolio PDF downloaded");
     } catch (error) {
