@@ -1,5 +1,6 @@
 import storeDashboardShot from "@/assets/Store_Managment_System_Dashboard.png?w=960&format=webp&quality=78";
 import kabulRentalShot from "@/assets/kabul-car-rental.jpg.asset.json";
+import geoWebsiteShot from "@/assets/geo-website.webp.asset.json";
 import artGallery from "@/assets/ArtGallery_php.jpg?w=960&format=webp&quality=78";
 
 
@@ -12,7 +13,7 @@ export const profile = {
   intro: "I'm a developer focused on building fast, modern, and clean web applications using React.js, Next.js, Node.js, Express.js, and MongoDB.\n\n\n\n",
   stats: [
     { value: "3", label: "Experience Roles" },
-    { value: "3", label: "Featured Projects" },
+    { value: "4", label: "Featured Projects" },
     { value: "+1", label: "Years Experience" },
   ],
 };
@@ -69,6 +70,25 @@ export const additionalSkills: Tech[] = [
 
 // Project repositories are included only when supplied.
 export const projects = [
+  {
+    id: 4,
+    title: "Girls Education Organization (GEO) – Website Development",
+    summary: "BTB Team collaboration · Frontend foundation & homepage",
+    description: "Collaborated with the BTB Team to develop the Girls Education Organization (GEO) website, establishing the React frontend foundation and designing and developing the homepage.",
+    image: geoWebsiteShot.url,
+    tech: ["React.js", "JavaScript", "Vite", "Tailwind CSS v4", "Zustand", "JSON Server", "Lucide React"],
+    features: [
+      "Set up the React project structure, development environment, Tailwind CSS v4, and required dependencies.",
+      "Implemented English and Persian/Dari language support with Zustand and RTL/LTR direction handling.",
+      "Integrated JSON Server with a db.json mock database for frontend development.",
+      "Built the homepage navigation, hero, introduction, language switcher, registration, and course exploration sections.",
+    ],
+    showFeatures: true,
+    github: "https://github.com/BTB-Team",
+    githubLabel: "BTB Team GitHub",
+    demo: "",
+    featured: true,
+  },
   {
     id: 3,
     title: "Kabul Car Rental Website",

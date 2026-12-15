@@ -1,4 +1,5 @@
 # Current tasks
+- In progress: add GEO first with the supplied screenshot, concise contributions, technologies and accurately labeled BTB team link; verify desktop and mobile display.
 - Completed: initial JavaScript reduced from 6,456 kB to 780 kB; PDF generation loads only on demand and only used icons are imported.
 - Completed: WebP website images and nonblocking fonts; oversized favicon fallback removed while Vite SVG remains.
 - Completed: immediate hero content, static decorative backgrounds, reduced card blur and reduced-motion support.

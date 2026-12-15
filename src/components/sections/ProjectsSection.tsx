@@ -54,12 +54,12 @@ export const ProjectsSection = () => {
                   {project.description}
                 </p>
 
-                {"outcome" in project && (
+                {("outcome" in project || ("showFeatures" in project && project.showFeatures)) && (
                   <>
                     <ul className="mb-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted-foreground">
                       {project.features.map((feature) => <li key={feature}>{feature}</li>)}
                     </ul>
-                    <p className="mb-5 border-l-2 border-primary pl-3 text-sm leading-relaxed text-muted-foreground">{project.outcome}</p>
+                    {"outcome" in project && <p className="mb-5 border-l-2 border-primary pl-3 text-sm leading-relaxed text-muted-foreground">{project.outcome}</p>}
                   </>
                 )}
 
@@ -81,16 +81,16 @@ export const ProjectsSection = () => {
                     rel="noreferrer noopener"
                     className="inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-primary"
                   >
-                    <Github className="h-4 w-4" /> Code
+                    <Github className="h-4 w-4" /> {"githubLabel" in project ? project.githubLabel : "Code"}
                   </a>}
-                  <a
+                  {project.demo && <a
                     href={project.demo}
                     target="_blank"
                     rel="noreferrer noopener"
                     className="inline-flex items-center gap-1.5 text-sm text-primary link-underline"
                   >
                     Live Demo <ArrowUpRight className="h-4 w-4" />
-                  </a>
+                  </a>}
                 </div>
               </div>
             </motion.article>
