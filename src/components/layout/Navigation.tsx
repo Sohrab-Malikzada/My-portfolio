@@ -64,7 +64,7 @@ export const Navigation = () => {
                 <Code2 className="h-4 w-4" />
               </span>
               <span className="font-mono text-sm font-semibold text-primary">
-                &lt;SM /&gt;
+                {"\n"}
               </span>
             </a>
 
@@ -130,7 +130,7 @@ export const Navigation = () => {
           >
             <div className="flex h-full flex-col p-6">
               <div className="mb-12 flex items-center justify-between">
-                <span className="font-mono text-sm text-primary">&lt;SM /&gt;</span>
+                <span className="font-mono text-sm text-primary">{"\n"}</span>
                 <Button
                   variant="ghost"
                   size="icon"

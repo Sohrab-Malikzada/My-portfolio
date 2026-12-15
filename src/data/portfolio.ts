@@ -9,11 +9,11 @@ export const profile = {
   lastName: "Malikzada",
   title: "Full-Stack Web Developer",
   availability: "Available for opportunities",
-  intro: "Full-Stack Web Developer with hands-on, real-world experience in web development and collaborative software projects.",
+  intro: "I'm a developer focused on building fast, modern, and clean web applications using React.js, Next.js, Node.js, Express.js, and MongoDB.\n\n\n\n",
   stats: [
     { value: "3", label: "Experience Roles" },
     { value: "3", label: "Featured Projects" },
-    { value: "1+", label: "Years Experience" },
+    { value: "+1", label: "Years Experience" },
   ],
 };
 
