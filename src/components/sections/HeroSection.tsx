@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Github, Linkedin, Mail, Terminal, Triangle } from "lucide-react";
+import { ArrowRight, Github, Linkedin, Mail, Triangle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { DownloadPortfolioButton } from "@/components/DownloadPortfolioButton";
 import { profile, contact, githubUrl, linkedinUrl, vercelUrl } from "@/data/portfolio";
@@ -71,7 +71,6 @@ export const HeroSection = () => {
               transition={{ duration: 0.6, delay: 0.35 }}
               className="mt-6 flex items-center gap-3 text-2xl font-extrabold tracking-tight md:text-3xl"
             >
-              <Terminal className="h-5 w-5 text-primary" />
               <span className="text-gradient">{profile.title}</span>
             </motion.div>
 
