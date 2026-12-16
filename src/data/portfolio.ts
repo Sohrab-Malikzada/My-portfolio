@@ -85,7 +85,7 @@ export const projects = [
     ],
     showFeatures: true,
     github: "https://github.com/BTB-Team",
-    githubLabel: "BTB Team GitHub",
+    githubLabel: "Code",
     demo: "",
     featured: true,
   },
