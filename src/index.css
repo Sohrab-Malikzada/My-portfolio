@@ -29,8 +29,7 @@
     --accent-foreground: 0 0% 100%;
 
     --success: 145 45% 40%;
-    --availability: 145 100% 68%;
-    --availability-surface: 155 62% 8%;
+    --availability: 142.8 64.2% 24.1%;
 
     --destructive: 0 72% 51%;
     --destructive-foreground: 0 0% 100%;
@@ -190,18 +189,12 @@
 
   .availability-badge {
     color: hsl(var(--availability));
-    border: 1px solid hsl(var(--availability) / 0.65);
-    background: linear-gradient(120deg, hsl(var(--availability-surface)), hsl(var(--availability-surface) / 0.94));
-    box-shadow:
-      0 0 0 4px hsl(var(--availability) / 0.06),
-      0 0 24px hsl(var(--availability) / 0.22),
-      inset 0 1px 0 hsl(var(--availability) / 0.16);
-    text-shadow: 0 0 12px hsl(var(--availability) / 0.45);
+    border: 1px solid hsl(var(--availability) / 0.3);
+    background: hsl(var(--availability) / 0.1);
   }
 
   .availability-dot {
     background: hsl(var(--availability));
-    box-shadow: 0 0 0 4px hsl(var(--availability) / 0.12), 0 0 12px hsl(var(--availability) / 0.8);
   }
 
   .hover-lift {

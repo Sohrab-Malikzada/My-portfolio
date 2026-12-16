@@ -39,10 +39,10 @@ export const HeroSection = () => {
               initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="availability-badge mb-8 inline-flex items-center gap-3 rounded-full px-5 py-2.5"
+              className="availability-badge mb-8 inline-flex items-center gap-2 rounded-full px-4 py-1.5"
             >
               <span aria-hidden="true" className="availability-dot h-2 w-2 shrink-0 rounded-full" />
-              <span className="font-mono text-[11px] font-extrabold uppercase tracking-[0.18em]">
+              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.18em]">
                 {profile.availability}
               </span>
             </motion.div>
