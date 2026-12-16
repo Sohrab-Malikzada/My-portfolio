@@ -39,13 +39,10 @@ export const HeroSection = () => {
               initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="mb-8 inline-flex items-center gap-2 rounded-full border border-success/30 bg-success/10 px-4 py-1.5"
+              className="availability-badge mb-8 inline-flex items-center gap-3 rounded-full px-5 py-2.5"
             >
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-success opacity-75" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-success" />
-              </span>
-              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.18em] text-success">
+              <span aria-hidden="true" className="availability-dot h-2 w-2 shrink-0 rounded-full" />
+              <span className="font-mono text-[11px] font-extrabold uppercase tracking-[0.18em]">
                 {profile.availability}
               </span>
             </motion.div>
