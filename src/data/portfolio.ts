@@ -112,7 +112,7 @@ export const projects = [
     description:
       "A complete store management system covering inventory, sales, purchases, returns, customers, employees, payroll and debts — with a live analytics dashboard, filterable data tables and printable reports.",
     image: storeDashboardShot,
-    tech: ["React", "TypeScript", "Tailwind CSS", "Recharts", "Vite"],
+    tech: ["React", "JavaScript", "Tailwind CSS", "Recharts", "Vite"],
     features: [
       "Inventory & sales tracking",
       "Employee & payroll management",
