@@ -95,7 +95,7 @@ export const projects = [
     summary: "Team-based car rental platform · Frontend contribution",
     description: "Kabul Rental Car is a team-based web development project focused on providing an online platform for car rental services. I contributed to the frontend development using React.js, working on assigned tasks and developing reusable UI components.",
     image: kabulRentalShot.url,
-    tech: ["React.js", "Tailwind CSS"],
+    tech: ["React.js", "JavaScript", "Vite", "Tailwind CSS v4", "Zustand", "JSON Server", "Lucide React"],
     features: [
       "Car Card Component: Displaying car information in a structured and reusable format.",
       "Service Card Component: Presenting available rental services through reusable UI components.",
