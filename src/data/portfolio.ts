@@ -154,7 +154,6 @@ export const education = {
   location: "Kabul, Afghanistan",
 };
 
-export const websiteUrl = "https://sohrabmalikzada.vercel.app";
 export const githubUrl = "https://github.com/Sohrab-Malikzada";
 export const linkedinUrl = "https://linkedin.com/in/sohrab-malikzada";
 
@@ -191,12 +190,6 @@ export const contact = {
       value: "linkedin.com/in/sohrab-malikzada",
       href: linkedinUrl,
       icon: "linkedin" as const,
-    },
-    {
-      label: "Website",
-      value: "sohrabmalikzada.vercel.app",
-      href: websiteUrl,
-      icon: "website" as const,
     },
     {
       label: "Location",

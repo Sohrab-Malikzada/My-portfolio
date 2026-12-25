@@ -1,14 +1,13 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Github, Linkedin, Mail, Globe } from "lucide-react";
+import { ArrowRight, Github, Linkedin, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { DownloadPortfolioButton } from "@/components/DownloadPortfolioButton";
-import { profile, contact, githubUrl, linkedinUrl, websiteUrl } from "@/data/portfolio";
+import { profile, contact, githubUrl, linkedinUrl } from "@/data/portfolio";
 import profileImage from "@/assets/sohrab-profile.jpg?w=600&format=webp&quality=82";
 
 const socialLinks = [
   { icon: Github, href: githubUrl, label: "GitHub" },
   { icon: Linkedin, href: linkedinUrl, label: "LinkedIn" },
-  { icon: Globe, href: websiteUrl, label: "Website" },
   { icon: Mail, href: `mailto:${contact.email}`, label: "Email" },
 ];
 

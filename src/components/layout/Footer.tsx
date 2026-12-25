@@ -1,11 +1,10 @@
-import { Code2, Github, Linkedin, Mail, Heart, Globe } from "lucide-react";
+import { Code2, Github, Linkedin, Mail, Heart } from "lucide-react";
 import {
   navSections,
   profile,
   contact,
   githubUrl,
   linkedinUrl,
-  websiteUrl,
 } from "@/data/portfolio";
 
 export const Footer = () => (
@@ -37,7 +36,6 @@ export const Footer = () => (
           {[
             { icon: Github, href: githubUrl, label: "GitHub" },
             { icon: Linkedin, href: linkedinUrl, label: "LinkedIn" },
-            { icon: Globe, href: websiteUrl, label: "Website" },
             { icon: Mail, href: `mailto:${contact.email}`, label: "Email" },
           ].map((s) => (
             <a
