@@ -7,7 +7,7 @@ import {
   Mail,
   MapPin,
   Phone,
-  Triangle,
+  Globe,
   ExternalLink,
   Send,
 } from "lucide-react";
@@ -26,7 +26,7 @@ const iconMap = {
   phone: Phone,
   github: Github,
   linkedin: Linkedin,
-  vercel: Triangle,
+  website: Globe,
   location: MapPin,
 } as const;
 
