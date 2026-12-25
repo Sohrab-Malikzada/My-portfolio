@@ -1,6 +1,6 @@
 import storeDashboardShot from "@/assets/Store_Managment_System_Dashboard.png?w=960&format=webp&quality=78";
-import kabulRentalShot from "@/assets/kabul-car-rental.jpg.asset.json";
-import geoWebsiteShot from "@/assets/geo-website.webp.asset.json";
+import kabulRentalShot from "@/assets/kabul-car-rental.jpg?w=960&format=webp&quality=78";
+import geoWebsiteShot from "@/assets/geo-website.webp?w=960&format=webp&quality=78";
 import artGallery from "@/assets/ArtGallery_php.jpg?w=960&format=webp&quality=78";
 
 
@@ -75,7 +75,7 @@ export const projects = [
     title: "Girls Education Organization (GEO) – Website Development",
     summary: "BTB Team collaboration · Frontend foundation & homepage",
     description: "Collaborated with the BTB Team to develop the Girls Education Organization (GEO) website, establishing the React frontend foundation and designing and developing the homepage.",
-    image: geoWebsiteShot.url,
+    image: geoWebsiteShot,
     tech: ["React.js", "JavaScript", "Vite", "Tailwind CSS v4", "Zustand", "JSON Server", "Lucide React"],
     features: [
       "Set up the React project structure, development environment, Tailwind CSS v4, and required dependencies.",
@@ -94,7 +94,7 @@ export const projects = [
     title: "Kabul Car Rental Website",
     summary: "Team-based car rental platform · Frontend contribution",
     description: "Kabul Rental Car is a team-based web development project focused on providing an online platform for car rental services. I contributed to the frontend development using React.js, working on assigned tasks and developing reusable UI components.",
-    image: kabulRentalShot.url,
+    image: kabulRentalShot,
     tech: ["React.js", "JavaScript", "Vite", "Tailwind CSS v4", "Zustand", "JSON Server", "Lucide React"],
     features: [
       "Car Card Component: Displaying car information in a structured and reusable format.",
